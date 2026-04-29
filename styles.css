@@ -1,0 +1,25 @@
+body {
+  background-color: beige;
+}
+.card {
+  padding: 15px;
+  background-color: crimson;
+  border: 10px double darkred;
+  border-radius:10px;
+}
+.title {
+  color: beige;
+  text-align: center;
+  font-family: Monospace;
+  font-display: bold;
+}
+.paragrafo {
+  color: beige;
+  font-family: Monospace;
+  text-align: center;
+}
+
+.input[type="checkbox"] {
+    vertical-align: middle;
+    position: relative;
+    top: -1px;
